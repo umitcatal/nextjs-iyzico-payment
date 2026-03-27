@@ -1,0 +1,12 @@
+{
+  "github.copilot.config.commitMessageGeneration.instructions": [
+    {
+      "text": "Always write generated commit messages in English. Use Conventional Commits format. Start with one of: feat, fix, chore, docs, refactor, test, build, ci, perf, style, or revert."
+    }
+  ],
+  "github.copilot.config.pullRequestDescriptionGeneration.instructions": [
+    {
+      "text": "Always write generated pull request titles and descriptions in English. Keep the title concise. In the description, include a short summary and a bullet list of key changes."
+    }
+  ]
+}
